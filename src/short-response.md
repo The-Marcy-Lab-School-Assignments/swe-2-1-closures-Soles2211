@@ -19,6 +19,7 @@ What are the core principles of encapsulation in object-oriented programming?
 
 Your response here...
 
+The core principles of encapsulation in object-oriented programming are 
 ---
 
 ## Question 2
@@ -76,4 +77,4 @@ Finally, update the code snippet above to fix it.
 
 ### Response 3
 
-Your response here...
+The `this` keyword is a tool we can use in JavaScript to refer to objects in different contexts. By itself and inside functions, `this` refers to the `global object` or an object that represents the the global scope.
